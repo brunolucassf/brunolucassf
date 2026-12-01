@@ -49,12 +49,20 @@ My stack is **TypeScript, Node.js, React, Next.js and PostgreSQL**, with **GSAP*
 <a href="https://github.com/brunolucassf/NeruzBot">Repository &amp; architecture</a> · <a href="https://neruz.cloud">Live website ↗</a>
 </td>
 <td width="50%" valign="top">
-<p><strong>In production · private code</strong></p>
-<ul>
-<li><strong>BL Distribuições CRM</strong>: WhatsApp support, sales management and AI agents, used daily. Next.js, React, TypeScript, Node.js and PostgreSQL.</li>
-<li><strong>Hair-loss quiz</strong>: quiz with an admin panel and checkout, live. <a href="https://github.com/brunolucassf/teste-de-calvicie">Front-end on GitHub</a>.</li>
-<li><strong>Websites and platforms</strong> for clinics and healthcare professionals.</li>
-</ul>
+<img src="assets/crm.en.svg" width="100%" alt="BL Distribuições AI-powered CRM — WhatsApp, sales management and AI agents" />
+<p>A custom CRM with WhatsApp support, orders, products, campaigns and AI agents, used daily by real customers. Private source code.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/brunolucassf/teste-de-calvicie"><img src="assets/calvicie.en.svg" width="100%" alt="Hair-loss quiz — quiz with an admin panel and checkout" /></a>
+<p>An interactive hair-profile quiz with an admin panel and checkout, live for a real client. The public repository contains the front-end only.</p>
+<a href="https://github.com/brunolucassf/teste-de-calvicie">Front-end on GitHub</a> · <a href="https://testedecalvicie.com.br">Website ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://fontedev.com"><img src="assets/sites.en.svg" width="100%" alt="Sites and platforms for clinics and healthcare professionals" /></a>
+<p>Corporate sites, landing pages and member areas for clinics, doctors and healthcare professionals, with ongoing maintenance.</p>
+<a href="https://fontedev.com">See it on fontedev.com ↗</a>
 </td>
 </tr>
 </table>
