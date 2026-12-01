@@ -53,18 +53,6 @@ My stack is **TypeScript, Node.js, React, Next.js and PostgreSQL**, with **GSAP*
 <p>A custom CRM with WhatsApp support, orders, products, campaigns and AI agents, used daily by real customers. Private source code.</p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/brunolucassf/teste-de-calvicie"><img src="assets/calvicie.en.svg" width="100%" alt="Hair-loss quiz — quiz with an admin panel and checkout" /></a>
-<p>An interactive hair-profile quiz with an admin panel and checkout, live for a real client. The public repository contains the front-end only.</p>
-<a href="https://github.com/brunolucassf/teste-de-calvicie">Front-end on GitHub</a> · <a href="https://testedecalvicie.com.br">Website ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://fontedev.com"><img src="assets/sites.en.svg" width="100%" alt="Sites and platforms for clinics and healthcare professionals" /></a>
-<p>Corporate sites, landing pages and member areas for clinics, doctors and healthcare professionals, with ongoing maintenance.</p>
-<a href="https://fontedev.com">See it on fontedev.com ↗</a>
-</td>
-</tr>
 </table>
 
 More websites and interface work at **[fontedev.com ↗](https://fontedev.com)**. All my links at **[fontedev.com/links ↗](https://fontedev.com/links)**.
